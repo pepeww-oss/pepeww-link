@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="X-UA-Compatible" content="ie=edge">
+  <title>Holaa</title>
+ <style>
+ body {
+   background-color: black;
+ }
+ .welcome{
+   font-style: bold;
+   color: white;
+   text-align: center;
+   text-shadow: 0px 0px 20px lightskyblue;
+ }
+ .sertifikat{
+   color: white;
+   text-align:;
+   text-shadow: 0px 0px 15px lightskyblue;
+   font-size: 1em;
+   animation: fadeIn 2s ease-in-out;
+ }
+ .desk{
+   font-style: italic;
+   color: white;
+   text-align: center;
+ }
+ .aturan {
+   font-style: bold;
+   color: white;
+   text-shadow: 0px 0px 20px lightskyblue;
+ }
+ .container-welcome{
+   background-color: transparent;
+   box-shadow: 0px 0px 10px lightcyan;
+   border: 2px solid lightcyan;
+   border-radius: 10px 10px 0px 0px;
+   animation: fadeIn 3s ease-in-out;
+ }
+ .simak{
+   color: white;
+   text-shadow: 0px 0px 10px lightskyblue;
+   text-align: center;
+   font-size: 10px;
+   border:2px solid lightblue;
+   box-shadow:0px 0px 10px lightcyan;
+   border-radius: 0px 0px 10px 10px;
+   animation: fadeIn 3s ease-in-out;
+ }
+ .gambar{
+   border: 1px solid lightskyblue;
+   box-shadow: 0px 0px 20px lightcyan;
+   border-radius: 20px;
+   animation: fadeIn 3s ease-in-out;
+ }
+ .button-audio{
+   color: skyblue;
+   background-color: transparent;
+   border: 2px solid lightblue;
+   border-radius: 10pc;
+   box-shadow: 0px 0px 15px lightskyblue;
+ }
+ .button-sertifikat{
+  background-color: transparent;
+  color: lightskyblue;
+  cursor: pointer;
+  border-radius: 15px;
+  border: 2px solid skyblue;
+  align-self: center;
+  animation: fadeIn 3s ease-in-out;
+ }
+     @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(20px); }
+      to { opacity: 5; transform: translateY(0); }
+    }
+ </style>
+</head>
+<body>
+ <div class="container-welcome">
+   <h1 class="welcome ">Welcome Ainurr</h1>
+    <p class="desk">Sekarang sa cuman mau jujur setelah 1-2 tahun sa pendam sendiri.</p>
+    <ul class="aturan">
+     <h3 class="aturan">Wajib baca :</h3>
+     <li>Jangan langsung klik button di paling bawah</li>
+     <li>bacalah sampai habis</li>
+     <li>wajib putar lagu</li>
+   </ul>
+ </div>
+  <div class="simak">
+    <h1>silahkan di simak😞</h1>
+     <audio id="lagu" autoplay loop>
+     <source src="473ea3d9640bc8eec3b5a67d978e38d1.mp3" type="audio/mpeg">
+    </audio>
+     <button class="button-audio" onclick="document.getElementById('lagu').play()">▶ Putar Lagu</button>
+ </div>
+  <img class="gambar" src="Screenshot_20250828-193001.jpg" alt="surat" width="520" height="1000">
+  <img class="gambar" src="Screenshot_20250828-193014.jpg" alt="surat" width="520" height="100">
+  <div> 
+    <h1 class="sertifikat">ikutilah aturan yang tertera, jika sudah selesai membaca silahkan ambil sertifikat anda di bawah : </h1>
+    <button class="button-sertifikat" onclick="location.href='yamete.html'">sertifikat</button>
+ </div>
+</body>
+</html>
